@@ -1,0 +1,38 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2028 총선 전망 · 2026.12.19</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f1f5f8;color:#192c40;font:15px/1.65 "Malgun Gothic",sans-serif}header{background:#142b43;color:white;padding:28px 18px;border-bottom:5px solid #35baab}main,.head{max-width:1120px;margin:auto}main{padding:20px 14px 48px}.head{padding:0 5px}h1,h2,p{margin:0 0 10px}h1{font-size:clamp(25px,4vw,38px)}h2{font-size:20px}small,.muted{color:#52667a}header small{color:#9edfd6}.card{background:white;border:1px solid #dce4eb;border-radius:14px;padding:18px;margin-bottom:15px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}.tile{background:#f3f6f9;border-radius:9px;padding:13px}.big{font-size:29px;font-weight:800}.bar{display:flex;height:32px;border-radius:8px;overflow:hidden;margin:14px 0}.bar span{color:white;text-align:center;overflow:hidden;white-space:nowrap;font-weight:bold;line-height:32px}button,select,input{font:inherit;border:1px solid #b9c7d3;border-radius:8px;background:white;padding:8px;color:inherit}button{cursor:pointer}label{display:inline-flex;gap:8px;align-items:center;flex-wrap:wrap;margin:4px 10px 8px 0}.scroll{overflow:auto;max-height:580px}table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:14px}th,td{text-align:right;padding:9px 10px;border-bottom:1px solid #e4e9ef}th{background:#eaf0f5;position:sticky;top:0}th:first-child,td:first-child{text-align:left}a{color:#165c99}.note{background:#e7f5f2;border-radius:8px;padding:12px;margin:10px 0;color:#175b52}details{margin:10px 0}summary{cursor:pointer;font-weight:bold}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.active{background:#193b57;color:white}footer{font-size:13px;color:#52667a}
+</style>
+<header><div class="head"><small>2026. 12. 19. 기준 · 공천 전 조건부 전망</small><h1>2028 총선 의석 전망</h1><p>이번 주 발표된 전국 정당 지지도와 지역별 기준선을 결합한 4만 회 모의실험</p></div></header>
+<main>
+<section class="card"><label>시나리오 <select id="case"></select></label><div id="hero"></div></section>
+<section class="card"><h2>정당별 의석</h2><div id="seats"></div><p class="muted">기대의석은 모의실험 평균입니다. 비례 의석은 다섯 정당에 비례 배분한 예시입니다.</p></section>
+<section class="card"><h2>지역구 탐색</h2><div><label>시도 <select id="region"></select></label><label>검색 <input id="search" placeholder="지역구 이름"></label><label><input type="checkbox" id="close"> 격차 3%p 미만</label><button id="csv">CSV 저장</button></div><div id="district"></div></section>
+<section class="card"><h2>시나리오 비교</h2><div id="compare"></div></section>
+<section class="card"><h2>사용한 여론조사</h2><div id="polls"></div><p class="muted">12월 14~18일 발표된 6개 기관의 조사입니다. 리얼미터의 실제 조사일은 10~11일입니다. 기관별 동일 가중이며 한길리서치는 ARS 중심 혼합 조사입니다. 방식 균형 시나리오는 전화면접과 ARS 중심 조사의 평균에 각각 50%를 적용합니다.</p></section>
+<section class="card"><h2>계산과 한계</h2>
+<details open><summary>지역구 기준</summary><p>2024년 선거구 254개를 임시 사용합니다. 전국 기준은 50 + 0.35 × (민주당 + 조국혁신당 + 진보당 − 국민의힘)입니다. 2024년 시도 편차 75%와 2026년 지선 편차 25%, 시도 내 지역구 편차를 더했습니다. 2026년에는 진보정당 합산에 따른 편차를 일부 보정하고 시도별 지역구 편차의 가중평균을 0으로 맞췄습니다. 과거 총선 기준선에는 진보정당 보정이 완전히 반영되지 않았습니다.</p></details>
+<details><summary>후보와 다자구도</summary><p>기준은 민주·진보계 단일후보와 국민의힘 후보가 경쟁하는 가정입니다. 독자 출마 시나리오에서는 우선 검토 지역의 과거 기반으로 추정한 진보 후보 몫을 민주·진보계에서 분리합니다. 실제 공천, 개혁신당·무소속 후보, 후보별 조사 및 개인 경쟁력은 확정되지 않아 별도로 반영하지 않았습니다.</p></details>
+<details><summary>불확실성과 비례대표</summary><p>과거 모형의 전국 공통 오차와 지역구 잔차를 재추출했습니다. 표시 범위는 모의실험 10~90분위이며 선거일까지의 정국 변화와 선거제 변경을 포괄하지 않습니다. 비례는 다섯 정당 지지도만 정규화해 최대잔여 방식으로 배분한 단순 예시입니다. 기타 정당과 무당층의 실제 선택, 연합명부, 준연동 배분은 결과를 크게 바꿀 수 있습니다.</p></details>
+<p class="note">이 전망은 지금 투표한다는 가정의 조건부 계산입니다. 2028년 선거일의 확정 예측으로 해석할 수 없습니다.</p></section>
+<footer>원자료 링크는 조사 표의 기관명에서 열 수 있습니다. 선거구 경계와 후보 확정 후 재산출이 필요합니다.</footer>
+</main>
+<script>
+const D=__DATA__, $=id=>document.getElementById(id), f=(x,n=1)=>Number(x).toFixed(n), pc=x=>f(x*100)+'%', colors=['#1765be','#c13d49','#273d64','#cf7125','#9f3675'];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function table(h,r){return '<div class="scroll"><table><thead><tr>'+h.map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+r.map(a=>'<tr>'+a.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>'}
+const keys=Object.keys(D.cases);$('case').innerHTML=keys.map(k=>'<option>'+k+'</option>').join('');
+$('region').innerHTML='<option>전국</option>'+[...new Set(D.cases['기준'].districts.map(x=>x.region))].map(x=>'<option>'+x+'</option>').join('');
+let shown=[];
+function drawRows(){let s=D.cases[$('case').value],q=$('search').value.replace(/ /g,''),r=$('region').value;
+shown=s.districts.filter(x=>(r==='전국'||r===x.region)&&(x.region+x.name).replace(/ /g,'').includes(q)&&(!$('close').checked||Math.abs(x.d-x.c)<3)).sort((a,b)=>Math.abs(a.d-a.c)-Math.abs(b.d-b.c));
+$('district').innerHTML='<p class="muted">'+shown.length+'곳</p>'+table(['지역구','민주계 후보','국민의힘','진보 독자','민주 승률','국힘 승률','진보 승률'],shown.map(x=>[esc(x.region+' '+x.name),f(x.d,2)+'%',f(x.c,2)+'%',f(x.p,2)+'%',pc(x.prob[0]),pc(x.prob[1]),pc(x.prob[2])]))}
+function render(){let s=D.cases[$('case').value];$('hero').innerHTML='<div class="grid">'+D.names.map((n,i)=>'<div class="tile"><span style="color:'+colors[i]+'">'+n+'</span><div class="big">'+f(s.mean[i])+'석</div><small>80% 범위 '+s.ranges[i][0]+'~'+s.ranges[i][1]+'석</small></div>').join('')+'</div><div class="bar">'+s.mean.map((v,i)=>v?'<span style="width:'+v/3+'%;background:'+colors[i]+'">'+(v>20?f(v):'')+'</span>':'').join('')+'</div><p class="note">전국 민주·진보계 양자 기준 '+f(s.nat,2)+'% · 민주당 과반 빈도 '+pc(s.majority[0])+' · 국민의힘 과반 빈도 '+pc(s.majority[1])+'</p>';
+$('seats').innerHTML=table(['정당','지역구 기대','비례 예시','합계 기대'],D.names.map((n,i)=>[n,f(s.local[i]),s.pr[i],f(s.mean[i])]));
+drawRows()}
+$('compare').innerHTML=table(['가정','전국 기준','민주당','국민의힘','진보당'],keys.map(k=>{let s=D.cases[k];return [k,f(s.nat,2)+'%',f(s.mean[0]),f(s.mean[1]),f(s.mean[4])]}));
+$('polls').innerHTML=table(['조사','조사 기간','방식','표본',...D.names],D.series.map(s=>['<a href="'+s.url+'">'+s.name+'</a>',s.start+'~'+s.end,s.method,s.n.toLocaleString(),...s.v.map(v=>f(v)+'%')]).concat([['동일 가중','—','—','—',...D.avg.map(v=>f(v,2)+'%')]]));
+$('case').onchange=render;['region','search','close'].forEach(k=>$(k).oninput=drawRows);
+$('csv').onclick=()=>{let rows=[['시도','지역구','민주계','국민의힘','진보 독자','민주 승률','국힘 승률','진보 승률'],...shown.map(x=>[x.region,x.name,f(x.d,3),f(x.c,3),f(x.p,3),...x.prob.map(v=>f(v*100,3))])];let b=new Blob(['\ufeff'+rows.map(r=>r.map(v=>'"'+String(v).replace(/"/g,'""')+'"').join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'}),u=URL.createObjectURL(b),a=document.createElement('a');a.href=u;a.download='2028_districts.csv';a.click();setTimeout(()=>URL.revokeObjectURL(u),500)};
+render();
+</script></html>
